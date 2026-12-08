@@ -1,25 +1,25 @@
 {
-  "update_date": "2026-12-04",
+  "update_date": "2026-12-08",
   "market_summary": {
     "taiex": {
-      "close": 42043.09,
-      "pct_change": 1.92
+      "close": 38886.28,
+      "pct_change": -5.07
     },
     "breadth": {
-      "up_count": 9,
+      "up_count": 11,
       "top_n": 50
     },
     "amount_stats": {
-      "today_amount": 1007589835568.0,
-      "day_over_day_pct": -20.14,
-      "five_day_pct": 346.87,
-      "twenty_day_pct": 1691.28
+      "today_amount": 842822770577.0,
+      "day_over_day_pct": -16.35,
+      "five_day_pct": 432.61,
+      "twenty_day_pct": 1375.08
     },
     "capital_guidance": {
       "core1_cap_slots": 2,
       "core2_cap_slots": 1,
       "base_cap_slots": 3,
-      "weakness_streak_days": 1,
+      "weakness_streak_days": 2,
       "override_cap_slots": null,
       "final_cap_slots": 3,
       "suggested_capital_pct": 60
@@ -27,231 +27,113 @@
   },
   "market_movers": [
     {
-      "code": "5274",
-      "name": "信驊",
-      "close": 12135.0,
-      "change": 610.0,
-      "trade_value": 13898737205.0,
+      "code": "3081",
+      "name": "聯亞",
+      "close": 1655.0,
+      "change": 150.0,
+      "trade_value": 7326480530.0,
       "market": "上櫃",
-      "pct_change": 5.292841648590022,
-      "market_share_pct": 1.3794,
-      "score": 4.1188,
-      "themes": [
-        "半導體業"
-      ]
-    },
-    {
-      "code": "6213",
-      "name": "聯茂",
-      "close": 586.0,
-      "change": 19.0,
-      "trade_value": 30693924232.0,
-      "market": "上市",
-      "pct_change": 3.3509700176366843,
-      "market_share_pct": 3.0463,
-      "score": 3.2596,
-      "themes": [
-        "電子零組件業"
-      ]
-    },
-    {
-      "code": "3443",
-      "name": "創意",
-      "close": 6730.0,
-      "change": 110.0,
-      "trade_value": 26068817230.0,
-      "market": "上市",
-      "pct_change": 1.6616314199395772,
-      "market_share_pct": 2.5872,
-      "score": 1.9393,
-      "themes": [
-        "半導體業"
-      ]
-    },
-    {
-      "code": "3026",
-      "name": "禾伸堂",
-      "close": 466.0,
-      "change": 6.5,
-      "trade_value": 10141831551.0,
-      "market": "上市",
-      "pct_change": 1.4145810663764962,
-      "market_share_pct": 1.0065,
-      "score": 1.2922,
-      "themes": [
-        "電子零組件業"
-      ]
-    },
-    {
-      "code": "3661",
-      "name": "世芯-KY",
-      "close": 4220.0,
-      "change": 20.0,
-      "trade_value": 26870969565.0,
-      "market": "上市",
-      "pct_change": 0.4761904761904762,
-      "market_share_pct": 2.6669,
-      "score": 1.1334,
-      "themes": [
-        "半導體業"
-      ]
-    },
-    {
-      "code": "2345",
-      "name": "智邦",
-      "close": 1565.0,
-      "change": 0.0,
-      "trade_value": 8528876065.0,
-      "market": "上市",
-      "pct_change": 0.0,
-      "market_share_pct": 0.8465,
-      "score": 0.2539,
+      "pct_change": 9.966777408637874,
+      "market_share_pct": 0.8693,
+      "score": 7.2375,
       "themes": [
         "通信網路業"
+      ]
+    },
+    {
+      "code": "3105",
+      "name": "穩懋",
+      "close": 578.0,
+      "change": 52.0,
+      "trade_value": 18629019245.0,
+      "market": "上櫃",
+      "pct_change": 9.885931558935361,
+      "market_share_pct": 2.2103,
+      "score": 7.5832,
+      "themes": [
+        "半導體業"
+      ]
+    },
+    {
+      "code": "3529",
+      "name": "力旺",
+      "close": 2950.0,
+      "change": 100.0,
+      "trade_value": 16206785665.0,
+      "market": "上櫃",
+      "pct_change": 3.508771929824561,
+      "market_share_pct": 1.9229,
+      "score": 3.033,
+      "themes": [
+        "半導體業"
+      ]
+    },
+    {
+      "code": "1815",
+      "name": "富喬",
+      "close": 113.5,
+      "change": 0.5,
+      "trade_value": 6815328709.0,
+      "market": "上櫃",
+      "pct_change": 0.4424778761061947,
+      "market_share_pct": 0.8086,
+      "score": 0.5523,
+      "themes": [
+        "電子零組件業"
       ]
     }
   ],
   "core1": {
     "range": {
-      "start": "2026-11-27",
-      "end": "2026-12-04",
+      "start": "2026-11-30",
+      "end": "2026-12-08",
       "days": 5
     },
     "list": [
       {
+        "code": "3105",
+        "name": "穩懋",
+        "score": 26.978699999999996,
+        "mark": null,
+        "price": 578.0,
+        "pct_change": 9.8859,
+        "market": "上櫃",
+        "themes": [
+          "半導體業"
+        ],
+        "relative_strength": 14.96,
+        "volume_ratio": 0.95,
+        "volume_drop_warning": false
+      },
+      {
         "code": "3037",
         "name": "欣興",
-        "score": 30.705699999999997,
+        "score": 23.0828,
         "mark": null,
-        "price": 788.0,
-        "pct_change": -4.6005,
+        "price": 710.0,
+        "pct_change": -9.8985,
         "market": "上市",
         "themes": [
           "電子零組件業",
           "AI伺服器供應鏈"
         ],
-        "relative_strength": -6.52,
-        "volume_ratio": 1.38,
+        "relative_strength": -4.83,
+        "volume_ratio": null,
         "volume_drop_warning": false
       },
       {
         "code": "2383",
         "name": "台光電",
-        "score": 26.8839,
+        "score": 19.5345,
         "mark": null,
-        "price": 4470.0,
-        "pct_change": -2.7203,
+        "price": 4025.0,
+        "pct_change": -9.9553,
         "market": "上市",
         "themes": [
           "電子零組件業"
         ],
-        "relative_strength": -4.64,
-        "volume_ratio": 1.09,
-        "volume_drop_warning": false
-      },
-      {
-        "code": "2408",
-        "name": "南亞科",
-        "score": 24.8615,
-        "mark": null,
-        "price": 358.5,
-        "pct_change": -2.8455,
-        "market": "上市",
-        "themes": [
-          "半導體業"
-        ],
-        "relative_strength": -4.77,
-        "volume_ratio": 0.8,
-        "volume_drop_warning": false
-      },
-      {
-        "code": "2327",
-        "name": "國巨*",
-        "score": 23.505399999999998,
-        "mark": null,
-        "price": 384.0,
-        "pct_change": -3.8798,
-        "market": "上市",
-        "themes": [
-          "電子零組件業"
-        ],
-        "relative_strength": -5.8,
-        "volume_ratio": 0.94,
-        "volume_drop_warning": false
-      },
-      {
-        "code": "3189",
-        "name": "景碩",
-        "score": 22.3696,
-        "mark": null,
-        "price": 577.0,
-        "pct_change": -6.9355,
-        "market": "上市",
-        "themes": [
-          "半導體業"
-        ],
-        "relative_strength": -8.86,
-        "volume_ratio": 0.72,
-        "volume_drop_warning": false
-      },
-      {
-        "code": "8046",
-        "name": "南電",
-        "score": 21.5594,
-        "mark": null,
-        "price": 750.0,
-        "pct_change": -4.7014,
-        "market": "上市",
-        "themes": [
-          "電子零組件業"
-        ],
-        "relative_strength": -6.62,
-        "volume_ratio": 0.85,
-        "volume_drop_warning": false
-      },
-      {
-        "code": "1303",
-        "name": "南亞",
-        "score": 21.2172,
-        "mark": null,
-        "price": 263.0,
-        "pct_change": -4.1894,
-        "market": "上市",
-        "themes": [
-          "塑膠工業"
-        ],
-        "relative_strength": -6.11,
-        "volume_ratio": 0.82,
-        "volume_drop_warning": false
-      },
-      {
-        "code": "3105",
-        "name": "穩懋",
-        "score": 19.3955,
-        "mark": null,
-        "price": 584.0,
-        "pct_change": -4.5752,
-        "market": "上櫃",
-        "themes": [
-          "半導體業"
-        ],
-        "relative_strength": -6.5,
-        "volume_ratio": 1.82,
-        "volume_drop_warning": false
-      },
-      {
-        "code": "3017",
-        "name": "奇鋐",
-        "score": 19.224600000000002,
-        "mark": null,
-        "price": 2855.0,
-        "pct_change": -6.2397,
-        "market": "上市",
-        "themes": [
-          "電腦及週邊設備業"
-        ],
-        "relative_strength": -8.16,
-        "volume_ratio": 0.85,
+        "relative_strength": -4.89,
+        "volume_ratio": null,
         "volume_drop_warning": false
       },
       {
@@ -259,117 +141,209 @@
         "name": "台玻",
         "score": 18.0298,
         "mark": null,
-        "price": 66.2,
-        "pct_change": -3.639,
+        "price": 59.6,
+        "pct_change": -9.9698,
         "market": "上市",
         "themes": [
           "玻璃陶瓷"
         ],
-        "relative_strength": -5.56,
-        "volume_ratio": 0.9,
+        "relative_strength": -4.9,
+        "volume_ratio": null,
         "volume_drop_warning": false
       },
       {
-        "code": "2368",
-        "name": "金像電",
-        "score": 17.7972,
+        "code": "2408",
+        "name": "南亞科",
+        "score": 17.5663,
         "mark": null,
-        "price": 868.0,
-        "pct_change": -9.3946,
+        "price": 334.0,
+        "pct_change": -6.834,
+        "market": "上市",
+        "themes": [
+          "半導體業"
+        ],
+        "relative_strength": -1.76,
+        "volume_ratio": null,
+        "volume_drop_warning": false
+      },
+      {
+        "code": "3189",
+        "name": "景碩",
+        "score": 16.765099999999997,
+        "mark": null,
+        "price": 520.0,
+        "pct_change": -9.8787,
+        "market": "上市",
+        "themes": [
+          "半導體業"
+        ],
+        "relative_strength": -4.81,
+        "volume_ratio": null,
+        "volume_drop_warning": false
+      },
+      {
+        "code": "2327",
+        "name": "國巨*",
+        "score": 16.3142,
+        "mark": null,
+        "price": 360.5,
+        "pct_change": -6.1198,
         "market": "上市",
         "themes": [
           "電子零組件業"
         ],
-        "relative_strength": -11.31,
-        "volume_ratio": 0.92,
+        "relative_strength": -1.05,
+        "volume_ratio": null,
         "volume_drop_warning": false
       },
       {
-        "code": "00631L",
-        "name": "元大台灣50正2",
-        "score": 17.3359,
-        "mark": null,
-        "price": 29.02,
-        "pct_change": 3.8654,
-        "market": "上市",
-        "themes": [],
-        "relative_strength": 1.95,
-        "volume_ratio": 0.64,
-        "volume_drop_warning": false
-      },
-      {
-        "code": "2308",
-        "name": "台達電",
-        "score": 17.3006,
-        "mark": null,
-        "price": 1200.0,
-        "pct_change": -2.834,
-        "market": "上市",
-        "themes": [
-          "電子零組件業",
-          "AI伺服器供應鏈"
-        ],
-        "relative_strength": -4.75,
-        "volume_ratio": 1.11,
-        "volume_drop_warning": false
-      },
-      {
-        "code": "2454",
-        "name": "聯發科",
-        "score": 16.8326,
+        "code": "2330",
+        "name": "台積電",
+        "score": 15.6168,
         "mark": "red_up",
-        "price": 3850.0,
-        "pct_change": -3.6295,
+        "price": 2140.0,
+        "pct_change": -5.3097,
         "market": "上市",
         "themes": [
           "半導體業",
-          "AI概念"
+          "AI伺服器供應鏈"
         ],
-        "relative_strength": -5.55,
-        "volume_ratio": 0.66,
+        "relative_strength": -0.24,
+        "volume_ratio": null,
+        "volume_drop_warning": false
+      },
+      {
+        "code": "1303",
+        "name": "南亞",
+        "score": 15.1732,
+        "mark": null,
+        "price": 237.0,
+        "pct_change": -9.8859,
+        "market": "上市",
+        "themes": [
+          "塑膠工業"
+        ],
+        "relative_strength": -4.82,
+        "volume_ratio": null,
+        "volume_drop_warning": false
+      },
+      {
+        "code": "3081",
+        "name": "聯亞",
+        "score": 14.4232,
+        "mark": "red_up",
+        "price": 1655.0,
+        "pct_change": 9.9668,
+        "market": "上櫃",
+        "themes": [
+          "通信網路業"
+        ],
+        "relative_strength": 15.04,
+        "volume_ratio": 0.78,
+        "volume_drop_warning": false
+      },
+      {
+        "code": "8046",
+        "name": "南電",
+        "score": 14.37,
+        "mark": null,
+        "price": 675.0,
+        "pct_change": -10.0,
+        "market": "上市",
+        "themes": [
+          "電子零組件業"
+        ],
+        "relative_strength": -4.93,
+        "volume_ratio": null,
         "volume_drop_warning": false
       },
       {
         "code": "3661",
         "name": "世芯-KY",
-        "score": 16.818399999999997,
+        "score": 13.8887,
         "mark": null,
-        "price": 4220.0,
-        "pct_change": 0.4762,
+        "price": 4085.0,
+        "pct_change": -3.1991,
         "market": "上市",
         "themes": [
           "半導體業"
         ],
-        "relative_strength": -1.44,
-        "volume_ratio": 1.67,
+        "relative_strength": 1.87,
+        "volume_ratio": null,
+        "volume_drop_warning": false
+      },
+      {
+        "code": "2454",
+        "name": "聯發科",
+        "score": 13.843699999999998,
+        "mark": null,
+        "price": 3725.0,
+        "pct_change": -3.2468,
+        "market": "上市",
+        "themes": [
+          "半導體業",
+          "AI概念"
+        ],
+        "relative_strength": 1.82,
+        "volume_ratio": null,
+        "volume_drop_warning": false
+      },
+      {
+        "code": "3711",
+        "name": "日月光投控",
+        "score": 12.607099999999999,
+        "mark": "red_up",
+        "price": 542.0,
+        "pct_change": -6.3903,
+        "market": "上市",
+        "themes": [
+          "半導體業"
+        ],
+        "relative_strength": -1.32,
+        "volume_ratio": null,
+        "volume_drop_warning": false
+      },
+      {
+        "code": "2344",
+        "name": "華邦電",
+        "score": 12.2462,
+        "mark": "red_up",
+        "price": 116.0,
+        "pct_change": -1.6949,
+        "market": "上市",
+        "themes": [
+          "半導體業"
+        ],
+        "relative_strength": 3.38,
+        "volume_ratio": null,
         "volume_drop_warning": false
       }
     ],
     "heat": {
-      "average": 30.0,
+      "average": 23.0,
       "level": 3,
       "label": "短線市場震盪",
       "sample_days": 5,
       "top_n": 50,
       "range": {
-        "start": "2026-11-27",
-        "end": "2026-12-04",
+        "start": "2026-11-30",
+        "end": "2026-12-08",
         "days": 5
       }
     },
     "sector_summary": [
       {
-        "sector": "電子零組件業",
-        "count": 6,
-        "percentage": 40.0
-      },
-      {
         "sector": "半導體業",
-        "count": 5,
-        "percentage": 33.3
+        "count": 8,
+        "percentage": 53.3
       },
       {
-        "sector": "塑膠工業",
+        "sector": "電子零組件業",
+        "count": 4,
+        "percentage": 26.7
+      },
+      {
+        "sector": "玻璃陶瓷",
         "count": 1,
         "percentage": 6.7
       }
@@ -377,297 +351,343 @@
   },
   "core2": {
     "range": {
-      "start": "2026-11-04",
-      "end": "2026-12-04",
+      "start": "2026-11-05",
+      "end": "2026-12-08",
       "days": 20
     },
     "list": [
       {
-        "code": "2330",
-        "name": "台積電",
-        "discounted_slope": 4554284665.605035,
-        "appearance_count": 11,
+        "code": "3529",
+        "name": "力旺",
+        "discounted_slope": 1718346260.3160787,
+        "appearance_count": 2,
         "mark": null,
-        "price": 2260.0,
-        "pct_change": -2.3758,
+        "price": 2950.0,
+        "pct_change": 3.5088,
+        "market": "上櫃",
+        "themes": [
+          "半導體業"
+        ],
+        "relative_strength": 8.58,
+        "volume_ratio": 1.86,
+        "volume_drop_warning": false
+      },
+      {
+        "code": "2308",
+        "name": "台達電",
+        "discounted_slope": 1082684523.311927,
+        "appearance_count": 11,
+        "mark": "green_down",
+        "price": 1080.0,
+        "pct_change": -10.0,
         "market": "上市",
         "themes": [
-          "半導體業",
+          "電子零組件業",
           "AI伺服器供應鏈"
         ],
-        "relative_strength": -4.3,
-        "volume_ratio": 0.61,
+        "relative_strength": -4.93,
+        "volume_ratio": null,
         "volume_drop_warning": false
       },
       {
         "code": "2313",
         "name": "華通",
-        "discounted_slope": 1077933323.2711372,
+        "discounted_slope": 970139990.9440235,
         "appearance_count": 3,
         "mark": null,
         "price": 217.0,
-        "pct_change": -7.8556,
+        "pct_change": 0.0,
         "market": "上市",
         "themes": [
           "電子零組件業"
         ],
-        "relative_strength": -9.78,
-        "volume_ratio": 2.07,
+        "relative_strength": 5.07,
+        "volume_ratio": null,
         "volume_drop_warning": false
       },
       {
         "code": "6213",
         "name": "聯茂",
-        "discounted_slope": 1007332004.2106328,
+        "discounted_slope": 906598803.7895695,
         "appearance_count": 7,
-        "mark": "green_down",
-        "price": 586.0,
-        "pct_change": 3.351,
+        "mark": null,
+        "price": 528.0,
+        "pct_change": -9.8976,
         "market": "上市",
         "themes": [
           "電子零組件業"
         ],
-        "relative_strength": 1.43,
-        "volume_ratio": 2.29,
+        "relative_strength": -4.83,
+        "volume_ratio": null,
         "volume_drop_warning": false
       },
       {
         "code": "3443",
         "name": "創意",
-        "discounted_slope": 924941845.534712,
+        "discounted_slope": 832447660.9812407,
         "appearance_count": 7,
         "mark": null,
-        "price": 6730.0,
-        "pct_change": 1.6616,
+        "price": 6460.0,
+        "pct_change": -4.0119,
         "market": "上市",
         "themes": [
           "半導體業"
         ],
-        "relative_strength": -0.26,
-        "volume_ratio": 1.15,
+        "relative_strength": 1.06,
+        "volume_ratio": null,
         "volume_drop_warning": false
       },
       {
         "code": "6274",
         "name": "台燿",
-        "discounted_slope": 848203008.1326296,
+        "discounted_slope": 763382707.3193668,
         "appearance_count": 9,
         "mark": null,
-        "price": 828.0,
-        "pct_change": -3.9443,
+        "price": 693.0,
+        "pct_change": -7.1046,
         "market": "上櫃",
         "themes": [
           "電子零組件業"
         ],
-        "relative_strength": -5.86,
-        "volume_ratio": 1.08,
+        "relative_strength": -2.03,
+        "volume_ratio": null,
         "volume_drop_warning": false
       },
       {
         "code": "2345",
         "name": "智邦",
-        "discounted_slope": 790924722.3012142,
+        "discounted_slope": 711832250.0710927,
         "appearance_count": 6,
         "mark": null,
-        "price": 1565.0,
-        "pct_change": 0.0,
+        "price": 1455.0,
+        "pct_change": -7.0288,
         "market": "上市",
         "themes": [
           "通信網路業"
         ],
-        "relative_strength": -1.92,
-        "volume_ratio": 0.73,
+        "relative_strength": -1.96,
+        "volume_ratio": null,
         "volume_drop_warning": false
       },
       {
         "code": "5274",
         "name": "信驊",
-        "discounted_slope": 754817625.4590799,
+        "discounted_slope": 679335862.9131719,
         "appearance_count": 3,
         "mark": null,
-        "price": 12135.0,
-        "pct_change": 5.2928,
+        "price": 11215.0,
+        "pct_change": 2.3733,
         "market": "上櫃",
         "themes": [
           "半導體業"
         ],
-        "relative_strength": 3.37,
-        "volume_ratio": 1.25,
+        "relative_strength": 7.44,
+        "volume_ratio": null,
         "volume_drop_warning": false
       },
       {
         "code": "2303",
         "name": "聯電",
-        "discounted_slope": 743780514.5211426,
+        "discounted_slope": 669402463.0690284,
         "appearance_count": 11,
         "mark": null,
-        "price": 91.5,
-        "pct_change": -3.3791,
+        "price": 87.1,
+        "pct_change": -4.8087,
         "market": "上市",
         "themes": [
           "半導體業"
         ],
-        "relative_strength": -5.3,
+        "relative_strength": 0.26,
         "volume_ratio": null,
         "volume_drop_warning": false
       },
       {
-        "code": "2344",
-        "name": "華邦電",
-        "discounted_slope": 647062730.7565782,
-        "appearance_count": 5,
-        "mark": null,
-        "price": 118.0,
-        "pct_change": -1.6667,
+        "code": "2368",
+        "name": "金像電",
+        "discounted_slope": 653234476.6329038,
+        "appearance_count": 10,
+        "mark": "green_down",
+        "price": 782.0,
+        "pct_change": -9.9078,
         "market": "上市",
         "themes": [
-          "半導體業"
+          "電子零組件業"
         ],
-        "relative_strength": -3.59,
+        "relative_strength": -4.84,
+        "volume_ratio": null,
+        "volume_drop_warning": false
+      },
+      {
+        "code": "00631L",
+        "name": "元大台灣50正2",
+        "discounted_slope": 622751038.59701,
+        "appearance_count": 9,
+        "mark": "green_down",
+        "price": 24.7,
+        "pct_change": -9.7882,
+        "market": "上市",
+        "themes": [],
+        "relative_strength": -4.72,
         "volume_ratio": null,
         "volume_drop_warning": false
       },
       {
         "code": "0050",
         "name": "元大台灣50",
-        "discounted_slope": 628610798.5229709,
+        "discounted_slope": 565749718.6706737,
         "appearance_count": 11,
         "mark": null,
-        "price": 96.4,
-        "pct_change": -2.8226,
+        "price": 91.65,
+        "pct_change": -4.9274,
         "market": "上市",
         "themes": [],
-        "relative_strength": -4.74,
-        "volume_ratio": 0.45,
+        "relative_strength": 0.14,
+        "volume_ratio": null,
         "volume_drop_warning": false
       },
       {
         "code": "3008",
         "name": "大立光",
-        "discounted_slope": 627827730.3439763,
+        "discounted_slope": 565044957.3095787,
         "appearance_count": 7,
         "mark": null,
-        "price": 4425.0,
-        "pct_change": -4.8387,
+        "price": 4105.0,
+        "pct_change": -7.2316,
         "market": "上市",
         "themes": [
           "光電業"
         ],
-        "relative_strength": -6.76,
+        "relative_strength": -2.16,
         "volume_ratio": null,
         "volume_drop_warning": false
       },
       {
-        "code": "3711",
-        "name": "日月光投控",
-        "discounted_slope": 607024451.5392884,
-        "appearance_count": 13,
-        "mark": null,
-        "price": 579.0,
-        "pct_change": -1.5306,
+        "code": "3017",
+        "name": "奇鋐",
+        "discounted_slope": 540132492.6906381,
+        "appearance_count": 9,
+        "mark": "green_down",
+        "price": 2570.0,
+        "pct_change": -9.9825,
         "market": "上市",
         "themes": [
-          "半導體業"
+          "電腦及週邊設備業"
         ],
-        "relative_strength": -3.45,
-        "volume_ratio": 0.61,
+        "relative_strength": -4.91,
+        "volume_ratio": null,
         "volume_drop_warning": false
       },
       {
         "code": "6669",
         "name": "緯穎",
-        "discounted_slope": 582647285.6742977,
+        "discounted_slope": 524382557.1068678,
         "appearance_count": 3,
         "mark": null,
-        "price": 1550.0,
-        "pct_change": -5.4878,
+        "price": 1440.0,
+        "pct_change": -7.0968,
         "market": "上市",
         "themes": [
           "電腦及週邊設備業"
         ],
-        "relative_strength": -7.41,
+        "relative_strength": -2.03,
         "volume_ratio": null,
-        "volume_drop_warning": false
-      },
-      {
-        "code": "3026",
-        "name": "禾伸堂",
-        "discounted_slope": 543187000.9353728,
-        "appearance_count": 2,
-        "mark": "green_down",
-        "price": 466.0,
-        "pct_change": 1.4146,
-        "market": "上市",
-        "themes": [
-          "電子零組件業"
-        ],
-        "relative_strength": -0.51,
-        "volume_ratio": 0.91,
-        "volume_drop_warning": false
-      },
-      {
-        "code": "4958",
-        "name": "臻鼎-KY",
-        "discounted_slope": 532486549.15918815,
-        "appearance_count": 7,
-        "mark": null,
-        "price": 406.5,
-        "pct_change": -4.3529,
-        "market": "上市",
-        "themes": [
-          "電子零組件業"
-        ],
-        "relative_strength": -6.27,
-        "volume_ratio": 0.9,
         "volume_drop_warning": false
       }
     ],
     "heat": {
-      "average": 24.2,
+      "average": 24.6,
       "level": 3,
       "label": "中期市場震盪",
       "sample_days": 20,
       "top_n": 50,
       "range": {
-        "start": "2026-11-04",
-        "end": "2026-12-04",
+        "start": "2026-11-05",
+        "end": "2026-12-08",
         "days": 20
       }
     },
     "sector_summary": [
-      {
-        "sector": "半導體業",
-        "count": 6,
-        "percentage": 40.0
-      },
       {
         "sector": "電子零組件業",
         "count": 5,
         "percentage": 33.3
       },
       {
-        "sector": "通信網路業",
-        "count": 1,
-        "percentage": 6.7
+        "sector": "半導體業",
+        "count": 4,
+        "percentage": 26.7
+      },
+      {
+        "sector": "未分類",
+        "count": 2,
+        "percentage": 13.3
       }
     ]
   },
   "red_up_tracker": [
+    {
+      "code": "2330",
+      "name": "台積電",
+      "market": "上市",
+      "trigger_date": "2026-12-08",
+      "trigger_close": null,
+      "price_diff": null,
+      "checks_remaining": 2,
+      "price_diff_pct": null,
+      "sell_date": null,
+      "status": "pending"
+    },
+    {
+      "code": "3081",
+      "name": "聯亞",
+      "market": "上櫃",
+      "trigger_date": "2026-12-08",
+      "trigger_close": null,
+      "price_diff": null,
+      "checks_remaining": 2,
+      "price_diff_pct": null,
+      "sell_date": null,
+      "status": "pending"
+    },
+    {
+      "code": "3711",
+      "name": "日月光投控",
+      "market": "上市",
+      "trigger_date": "2026-12-08",
+      "trigger_close": null,
+      "price_diff": null,
+      "checks_remaining": 2,
+      "price_diff_pct": null,
+      "sell_date": null,
+      "status": "pending"
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "market": "上市",
+      "trigger_date": "2026-12-08",
+      "trigger_close": null,
+      "price_diff": null,
+      "checks_remaining": 2,
+      "price_diff_pct": null,
+      "sell_date": null,
+      "status": "pending"
+    },
     {
       "code": "3105",
       "name": "穩懋",
       "market": "上櫃",
       "trigger_date": "2026-12-04",
       "trigger_close": 612.0,
-      "price_diff": -28.0,
+      "price_diff": -34.0,
       "checks_remaining": null,
-      "price_diff_pct": -4.58,
+      "price_diff_pct": -5.56,
       "sell_date": null,
       "status": "holding"
     },
     {
-      "code": "2308",
-      "name": "台達電",
+      "code": "2454",
+      "name": "聯發科",
       "market": "上市",
       "trigger_date": "2026-12-04",
       "trigger_close": null,
@@ -678,26 +698,14 @@
       "status": "pending"
     },
     {
-      "code": "2454",
-      "name": "聯發科",
-      "market": "上市",
-      "trigger_date": "2026-12-04",
-      "trigger_close": null,
-      "price_diff": null,
-      "checks_remaining": 2,
-      "price_diff_pct": null,
-      "sell_date": null,
-      "status": "pending"
-    },
-    {
       "code": "3661",
       "name": "世芯-KY",
       "market": "上市",
       "trigger_date": "2026-12-03",
       "trigger_close": 4230.0,
-      "price_diff": -10.0,
+      "price_diff": -145.0,
       "checks_remaining": null,
-      "price_diff_pct": -0.24,
+      "price_diff_pct": -3.43,
       "sell_date": null,
       "status": "holding"
     },
