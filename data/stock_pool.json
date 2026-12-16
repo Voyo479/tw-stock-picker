@@ -1,12 +1,12 @@
 {
   "reference_check": {
     "2330": {
-      "close": 2050.0,
-      "volume": 29130867.0
+      "close": 2000.0,
+      "volume": 36160506.0
     },
     "2454": {
-      "close": 3450.0,
-      "volume": 8988111.0
+      "close": 3355.0,
+      "volume": 7614743.0
     }
   },
   "trading_days": [
@@ -57,7 +57,8 @@
         "2026-12-01": 6.3818,
         "2026-12-03": 3.1929,
         "2026-12-04": 5.282,
-        "2026-12-11": 2.6479
+        "2026-12-11": 2.6479,
+        "2026-12-16": 1.7133
       },
       "trade_value_history": {
         "2026-10-28": 20072872750.0,
@@ -72,12 +73,13 @@
         "2026-12-01": 19699339530.0,
         "2026-12-03": 23784428802.0,
         "2026-12-04": 16409954026.0,
-        "2026-12-11": 8892047804.0
+        "2026-12-11": 8892047804.0,
+        "2026-12-16": 11016094956.0
       },
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-16",
       "last_classification": "core2",
-      "last_close": 324.0,
-      "last_pct_change": -2.1148,
+      "last_close": 330.0,
+      "last_pct_change": 1.8519,
       "market": "上市"
     },
     "2408": {
@@ -116,8 +118,8 @@
       },
       "last_seen": "2026-12-11",
       "last_classification": "core2",
-      "last_close": 286.5,
-      "last_pct_change": -5.4455,
+      "last_close": 278.5,
+      "last_pct_change": -2.7923,
       "market": "上市"
     },
     "3037": {
@@ -156,8 +158,8 @@
       },
       "last_seen": "2026-12-16",
       "last_classification": "core2",
-      "last_close": 605.0,
-      "last_pct_change": 0.1656,
+      "last_close": 564.0,
+      "last_pct_change": -6.7769,
       "market": "上市"
     },
     "8046": {
@@ -190,8 +192,8 @@
       },
       "last_seen": "2026-12-04",
       "last_classification": "core2",
-      "last_close": 516.0,
-      "last_pct_change": -6.6908,
+      "last_close": 483.5,
+      "last_pct_change": -6.2984,
       "market": "上市"
     },
     "2344": {
@@ -218,8 +220,8 @@
       },
       "last_seen": "2026-12-11",
       "last_classification": "core2",
-      "last_close": 96.4,
-      "last_pct_change": -4.5545,
+      "last_close": 93.5,
+      "last_pct_change": -3.0083,
       "market": "上市"
     },
     "3711": {
@@ -264,8 +266,8 @@
       },
       "last_seen": "2026-12-16",
       "last_classification": "core1",
-      "last_close": 504.0,
-      "last_pct_change": 2.8571,
+      "last_close": 482.5,
+      "last_pct_change": -4.2659,
       "market": "上市"
     },
     "4958": {
@@ -294,8 +296,8 @@
       },
       "last_seen": "2026-12-04",
       "last_classification": "core2",
-      "last_close": 286.5,
-      "last_pct_change": -7.5806,
+      "last_close": 269.5,
+      "last_pct_change": -5.9337,
       "market": "上市"
     },
     "3026": {
@@ -310,8 +312,8 @@
       },
       "last_seen": "2026-12-04",
       "last_classification": "core2",
-      "last_close": 329.0,
-      "last_pct_change": -6.7989,
+      "last_close": 328.0,
+      "last_pct_change": -0.304,
       "market": "上市"
     },
     "2409": {
@@ -326,8 +328,8 @@
       },
       "last_seen": "2026-11-13",
       "last_classification": "core2",
-      "last_close": 21.7,
-      "last_pct_change": -4.1943,
+      "last_close": 20.45,
+      "last_pct_change": -5.7604,
       "market": "上市"
     },
     "2317": {
@@ -366,8 +368,8 @@
       },
       "last_seen": "2026-12-16",
       "last_classification": "core1",
-      "last_close": 209.0,
-      "last_pct_change": 1.4563,
+      "last_close": 206.0,
+      "last_pct_change": -1.4354,
       "market": "上市"
     },
     "2330": {
@@ -408,8 +410,8 @@
       },
       "last_seen": "2026-12-16",
       "last_classification": "core1",
-      "last_close": 2050.0,
-      "last_pct_change": 1.99,
+      "last_close": 2000.0,
+      "last_pct_change": -2.439,
       "market": "上市"
     },
     "2308": {
@@ -448,8 +450,8 @@
       },
       "last_seen": "2026-12-11",
       "last_classification": "core2",
-      "last_close": 940.0,
-      "last_pct_change": -1.5707,
+      "last_close": 919.0,
+      "last_pct_change": -2.234,
       "market": "上市"
     },
     "1303": {
@@ -488,8 +490,8 @@
       },
       "last_seen": "2026-12-11",
       "last_classification": "core1",
-      "last_close": 201.5,
-      "last_pct_change": -9.4382,
+      "last_close": 186.5,
+      "last_pct_change": -7.4442,
       "market": "上市"
     },
     "2313": {
@@ -506,8 +508,8 @@
       },
       "last_seen": "2026-12-04",
       "last_classification": "core2",
-      "last_close": 183.5,
-      "last_pct_change": -9.828,
+      "last_close": 167.0,
+      "last_pct_change": -8.9918,
       "market": "上市"
     },
     "0050": {
@@ -544,8 +546,8 @@
       },
       "last_seen": "2026-12-16",
       "last_classification": "core2",
-      "last_close": 87.05,
-      "last_pct_change": 1.0447,
+      "last_close": 85.0,
+      "last_pct_change": -2.355,
       "market": "上市"
     },
     "2454": {
@@ -590,8 +592,8 @@
       },
       "last_seen": "2026-12-11",
       "last_classification": "core1",
-      "last_close": 3450.0,
-      "last_pct_change": -1.0043,
+      "last_close": 3355.0,
+      "last_pct_change": -2.7536,
       "market": "上市"
     },
     "2303": {
@@ -630,8 +632,8 @@
       },
       "last_seen": "2026-12-11",
       "last_classification": "core1",
-      "last_close": 82.5,
-      "last_pct_change": -1.0791,
+      "last_close": 79.7,
+      "last_pct_change": -3.3939,
       "market": "上市"
     },
     "3661": {
@@ -648,7 +650,7 @@
         "2026-12-04": 1.1334,
         "2026-12-09": 1.7059,
         "2026-12-11": 2.4858,
-        "2026-12-16": 5.7318
+        "2026-12-16": 1.572
       },
       "trade_value_history": {
         "2026-11-11": 15877213620.0,
@@ -662,12 +664,12 @@
         "2026-12-04": 26870969565.0,
         "2026-12-09": 15417392185.0,
         "2026-12-11": 13441141230.0,
-        "2026-12-16": 15645458075.0
+        "2026-12-16": 18642105120.0
       },
       "last_seen": "2026-12-16",
       "last_classification": "core1",
-      "last_close": 4040.0,
-      "last_pct_change": 7.3041,
+      "last_close": 4090.0,
+      "last_pct_change": 1.2376,
       "market": "上市"
     },
     "6274": {
@@ -702,8 +704,8 @@
       },
       "last_seen": "2026-12-10",
       "last_classification": "core2",
-      "last_close": 553.0,
-      "last_pct_change": -2.1239,
+      "last_close": 570.0,
+      "last_pct_change": 3.0741,
       "market": "上櫃"
     },
     "3008": {
@@ -734,8 +736,8 @@
       },
       "last_seen": "2026-12-09",
       "last_classification": "core2",
-      "last_close": 3915.0,
-      "last_pct_change": 0.5135,
+      "last_close": 3875.0,
+      "last_pct_change": -1.0217,
       "market": "上市"
     },
     "2449": {
@@ -752,8 +754,8 @@
       },
       "last_seen": "2026-11-26",
       "last_classification": "core2",
-      "last_close": 159.0,
-      "last_pct_change": -2.7523,
+      "last_close": 151.0,
+      "last_pct_change": -5.0314,
       "market": "上市"
     },
     "3017": {
@@ -786,8 +788,8 @@
       },
       "last_seen": "2026-12-16",
       "last_classification": "core2",
-      "last_close": 2335.0,
-      "last_pct_change": 2.1882,
+      "last_close": 2205.0,
+      "last_pct_change": -5.5675,
       "market": "上市"
     },
     "6213": {
@@ -814,8 +816,8 @@
       },
       "last_seen": "2026-12-04",
       "last_classification": "core2",
-      "last_close": 430.0,
-      "last_pct_change": -7.1274,
+      "last_close": 428.0,
+      "last_pct_change": -0.4651,
       "market": "上市"
     },
     "2383": {
@@ -854,8 +856,8 @@
       },
       "last_seen": "2026-12-16",
       "last_classification": "core2",
-      "last_close": 3660.0,
-      "last_pct_change": 1.9499,
+      "last_close": 3550.0,
+      "last_pct_change": -3.0055,
       "market": "上市"
     },
     "3653": {
@@ -890,8 +892,8 @@
       },
       "last_seen": "2026-12-16",
       "last_classification": "core1",
-      "last_close": 5025.0,
-      "last_pct_change": 6.4619,
+      "last_close": 4800.0,
+      "last_pct_change": -4.4776,
       "market": "上市"
     },
     "6669": {
@@ -908,8 +910,8 @@
       },
       "last_seen": "2026-12-01",
       "last_classification": "core2",
-      "last_close": 1395.0,
-      "last_pct_change": -0.3571,
+      "last_close": 1370.0,
+      "last_pct_change": -1.7921,
       "market": "上市"
     },
     "3189": {
@@ -936,8 +938,8 @@
       },
       "last_seen": "2026-12-04",
       "last_classification": "core2",
-      "last_close": 418.0,
-      "last_pct_change": -2.2222,
+      "last_close": 389.0,
+      "last_pct_change": -6.9378,
       "market": "上市"
     },
     "3443": {
@@ -952,7 +954,7 @@
         "2026-11-27": 4.7116,
         "2026-12-04": 1.9393,
         "2026-12-10": 4.1387,
-        "2026-12-16": 1.5698
+        "2026-12-16": 0.8305
       },
       "trade_value_history": {
         "2026-10-29": 13147402635.0,
@@ -964,12 +966,12 @@
         "2026-11-27": 9442201855.0,
         "2026-12-04": 26068817230.0,
         "2026-12-10": 18909261960.0,
-        "2026-12-16": 18741842255.0
+        "2026-12-16": 15761937415.0
       },
       "last_seen": "2026-12-16",
       "last_classification": "core1",
-      "last_close": 5985.0,
-      "last_pct_change": 1.1834,
+      "last_close": 6005.0,
+      "last_pct_change": 0.3342,
       "market": "上市"
     },
     "3105": {
@@ -988,7 +990,8 @@
         "2026-12-04": 6.9563,
         "2026-12-08": 7.5832,
         "2026-12-09": 7.6355,
-        "2026-12-10": 1.4525
+        "2026-12-10": 1.4525,
+        "2026-12-16": 5.2133
       },
       "trade_value_history": {
         "2026-10-29": 9261367420.0,
@@ -1004,12 +1007,13 @@
         "2026-12-04": 32187307211.0,
         "2026-12-08": 18629019245.0,
         "2026-12-09": 18629019245.0,
-        "2026-12-10": 22604285283.0
+        "2026-12-10": 22604285283.0,
+        "2026-12-16": 23299647737.0
       },
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-16",
       "last_classification": "core1",
-      "last_close": 501.0,
-      "last_pct_change": -0.9881,
+      "last_close": 532.0,
+      "last_pct_change": 6.1876,
       "market": "上櫃"
     },
     "3081": {
@@ -1019,19 +1023,21 @@
         "2026-11-13": 0.6074,
         "2026-12-04": 7.1857,
         "2026-12-08": 7.2375,
-        "2026-12-09": 7.2598
+        "2026-12-09": 7.2598,
+        "2026-12-16": 3.188
       },
       "trade_value_history": {
         "2026-11-03": 8179171170.0,
         "2026-11-13": 10662957765.0,
         "2026-12-04": 8016450515.0,
         "2026-12-08": 7326480530.0,
-        "2026-12-09": 7370125530.0
+        "2026-12-09": 7370125530.0,
+        "2026-12-16": 9708175645.0
       },
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-16",
       "last_classification": "core1",
-      "last_close": 1365.0,
-      "last_pct_change": -3.8732,
+      "last_close": 1420.0,
+      "last_pct_change": 4.0293,
       "market": "上櫃"
     },
     "2345": {
@@ -1060,8 +1066,8 @@
       },
       "last_seen": "2026-12-16",
       "last_classification": "core1",
-      "last_close": 1655.0,
-      "last_pct_change": 7.8176,
+      "last_close": 1585.0,
+      "last_pct_change": -4.2296,
       "market": "上市"
     },
     "2368": {
@@ -1098,8 +1104,8 @@
       },
       "last_seen": "2026-12-09",
       "last_classification": "core2",
-      "last_close": 640.0,
-      "last_pct_change": -1.2346,
+      "last_close": 623.0,
+      "last_pct_change": -2.6562,
       "market": "上市"
     },
     "8358": {
@@ -1112,8 +1118,8 @@
       },
       "last_seen": "2026-11-12",
       "last_classification": "core2",
-      "last_close": 238.5,
-      "last_pct_change": -3.0488,
+      "last_close": 253.5,
+      "last_pct_change": 6.2893,
       "market": "上櫃"
     },
     "1815": {
@@ -1146,8 +1152,8 @@
       },
       "last_seen": "2026-12-10",
       "last_classification": "core1",
-      "last_close": 98.5,
-      "last_pct_change": -0.6054,
+      "last_close": 97.0,
+      "last_pct_change": -1.5228,
       "market": "上櫃"
     },
     "1802": {
@@ -1180,8 +1186,8 @@
       },
       "last_seen": "2026-12-11",
       "last_classification": "core1",
-      "last_close": 57.8,
-      "last_pct_change": -3.5058,
+      "last_close": 54.1,
+      "last_pct_change": -6.4014,
       "market": "上市"
     },
     "3374": {
@@ -1204,8 +1210,8 @@
       },
       "last_seen": "2026-11-27",
       "last_classification": "core2",
-      "last_close": 245.5,
-      "last_pct_change": -6.8311,
+      "last_close": 254.0,
+      "last_pct_change": 3.4623,
       "market": "上櫃"
     },
     "00406A": {
@@ -1220,8 +1226,8 @@
       },
       "last_seen": "2026-11-25",
       "last_classification": "core2",
-      "last_close": 6.09,
-      "last_pct_change": 0.6612,
+      "last_close": 5.92,
+      "last_pct_change": -2.7915,
       "market": "上市"
     },
     "00631L": {
@@ -1254,8 +1260,8 @@
       },
       "last_seen": "2026-12-16",
       "last_classification": "core1",
-      "last_close": 22.23,
-      "last_pct_change": 2.9167,
+      "last_close": 21.15,
+      "last_pct_change": -4.8583,
       "market": "上市"
     },
     "5274": {
@@ -1264,18 +1270,20 @@
         "2026-11-10": 2.3014,
         "2026-11-11": 1.7015,
         "2026-12-04": 4.1188,
-        "2026-12-10": 3.1987
+        "2026-12-10": 3.1987,
+        "2026-12-16": 7.2244
       },
       "trade_value_history": {
         "2026-11-10": 10102169055.0,
         "2026-11-11": 12217125231.0,
         "2026-12-04": 13898737205.0,
-        "2026-12-10": 6172115845.0
+        "2026-12-10": 6172115845.0,
+        "2026-12-16": 5928836585.0
       },
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-16",
       "last_classification": "core1",
-      "last_close": 10600.0,
-      "last_pct_change": -3.8549,
+      "last_close": 11660.0,
+      "last_pct_change": 10.0,
       "market": "上櫃"
     },
     "00981A": {
@@ -1300,8 +1308,8 @@
       },
       "last_seen": "2026-12-04",
       "last_classification": "core2",
-      "last_close": 19.98,
-      "last_pct_change": 1.6794,
+      "last_close": 19.3,
+      "last_pct_change": -3.4034,
       "market": "上市"
     },
     "3324": {
@@ -1309,17 +1317,19 @@
       "history": {
         "2026-11-10": 6.5312,
         "2026-12-04": 7.2117,
-        "2026-12-10": 1.8724
+        "2026-12-10": 1.8724,
+        "2026-12-16": 2.0515
       },
       "trade_value_history": {
         "2026-11-10": 7640489130.0,
         "2026-12-04": 7831892839.0,
-        "2026-12-10": 5011876153.0
+        "2026-12-10": 5011876153.0,
+        "2026-12-16": 5850625185.0
       },
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-16",
       "last_classification": "core1",
-      "last_close": 765.0,
-      "last_pct_change": -5.3218,
+      "last_close": 785.0,
+      "last_pct_change": 2.6144,
       "market": "上櫃"
     },
     "6446": {
@@ -1335,7 +1345,7 @@
       "last_seen": "2026-11-25",
       "last_classification": null,
       "last_close": 1210.0,
-      "last_pct_change": -5.8366,
+      "last_pct_change": 0.0,
       "market": "上市"
     },
     "8299": {
@@ -1343,17 +1353,19 @@
       "history": {
         "2026-11-11": 1.366,
         "2026-11-27": 7.1187,
-        "2026-12-01": 4.1429
+        "2026-12-01": 4.1429,
+        "2026-12-16": 7.1712
       },
       "trade_value_history": {
         "2026-11-11": 12625199930.0,
         "2026-11-27": 9128377315.0,
-        "2026-12-01": 12707730900.0
+        "2026-12-01": 12707730900.0,
+        "2026-12-16": 7126520475.0
       },
-      "last_seen": "2026-12-01",
-      "last_classification": "core2",
-      "last_close": 1495.0,
-      "last_pct_change": -2.9221,
+      "last_seen": "2026-12-16",
+      "last_classification": "core1",
+      "last_close": 1560.0,
+      "last_pct_change": 9.8592,
       "market": "上櫃"
     },
     "6223": {
@@ -1366,8 +1378,8 @@
       },
       "last_seen": "2026-11-13",
       "last_classification": null,
-      "last_close": 3700.0,
-      "last_pct_change": -5.7325,
+      "last_close": 3810.0,
+      "last_pct_change": 2.973,
       "market": "上櫃"
     },
     "00632R": {
@@ -1380,22 +1392,24 @@
       },
       "last_seen": "2026-11-23",
       "last_classification": "core1",
-      "last_close": 11.84,
-      "last_pct_change": -1.251,
+      "last_close": 12.09,
+      "last_pct_change": 2.1115,
       "market": "上市"
     },
     "2468": {
       "name": "華經",
       "history": {
-        "2026-11-23": 7.0671
+        "2026-11-23": 7.0671,
+        "2026-12-16": 0.8961
       },
       "trade_value_history": {
-        "2026-11-23": 5687170061.0
+        "2026-11-23": 5687170061.0,
+        "2026-12-16": 5768411375.0
       },
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-12-16",
       "last_classification": "core1",
-      "last_close": 72.3,
-      "last_pct_change": 2.2631,
+      "last_close": 73.0,
+      "last_pct_change": 0.9682,
       "market": "上市"
     },
     "00991A": {
@@ -1408,8 +1422,8 @@
       },
       "last_seen": "2026-11-25",
       "last_classification": "core1",
-      "last_close": 11.2,
-      "last_pct_change": 0.9919,
+      "last_close": 10.73,
+      "last_pct_change": -4.1964,
       "market": "上市"
     },
     "2603": {
@@ -1424,8 +1438,8 @@
       },
       "last_seen": "2026-11-27",
       "last_classification": "core1",
-      "last_close": 251.5,
-      "last_pct_change": 0.0,
+      "last_close": 247.0,
+      "last_pct_change": -1.7893,
       "market": "上市"
     },
     "2412": {
@@ -1440,8 +1454,8 @@
       },
       "last_seen": "2026-11-27",
       "last_classification": null,
-      "last_close": 169.0,
-      "last_pct_change": 0.2967,
+      "last_close": 172.5,
+      "last_pct_change": 2.071,
       "market": "上市"
     },
     "00403A": {
@@ -1454,8 +1468,8 @@
       },
       "last_seen": "2026-11-25",
       "last_classification": "core1",
-      "last_close": 7.44,
-      "last_pct_change": 0.9498,
+      "last_close": 7.24,
+      "last_pct_change": -2.6882,
       "market": "上市"
     },
     "3529": {
@@ -1472,8 +1486,8 @@
       },
       "last_seen": "2026-12-09",
       "last_classification": "core2",
-      "last_close": 3215.0,
-      "last_pct_change": -5.4412,
+      "last_close": 3520.0,
+      "last_pct_change": 9.4868,
       "market": "上櫃"
     },
     "2382": {
@@ -1486,8 +1500,8 @@
       },
       "last_seen": "2026-11-25",
       "last_classification": "core1",
-      "last_close": 265.0,
-      "last_pct_change": 1.3384,
+      "last_close": 258.5,
+      "last_pct_change": -2.4528,
       "market": "上市"
     },
     "2379": {
@@ -1500,8 +1514,8 @@
       },
       "last_seen": "2026-11-25",
       "last_classification": null,
-      "last_close": 657.0,
-      "last_pct_change": 2.1773,
+      "last_close": 629.0,
+      "last_pct_change": -4.2618,
       "market": "上市"
     },
     "00919": {
@@ -1514,8 +1528,8 @@
       },
       "last_seen": "2026-11-25",
       "last_classification": null,
-      "last_close": 26.5,
-      "last_pct_change": 0.0378,
+      "last_close": 25.96,
+      "last_pct_change": -2.0377,
       "market": "上市"
     },
     "2357": {
@@ -1528,8 +1542,8 @@
       },
       "last_seen": "2026-11-25",
       "last_classification": null,
-      "last_close": 742.0,
-      "last_pct_change": -1.0667,
+      "last_close": 713.0,
+      "last_pct_change": -3.9084,
       "market": "上市"
     },
     "3034": {
@@ -1542,8 +1556,8 @@
       },
       "last_seen": "2026-11-25",
       "last_classification": null,
-      "last_close": 438.5,
-      "last_pct_change": 2.0955,
+      "last_close": 427.0,
+      "last_pct_change": -2.6226,
       "market": "上市"
     },
     "8069": {
@@ -1556,8 +1570,8 @@
       },
       "last_seen": "2026-11-25",
       "last_classification": null,
-      "last_close": 132.0,
-      "last_pct_change": -2.583,
+      "last_close": 130.0,
+      "last_pct_change": -1.5152,
       "market": "上櫃"
     },
     "2882": {
@@ -1570,8 +1584,8 @@
       },
       "last_seen": "2026-11-25",
       "last_classification": "core1",
-      "last_close": 93.5,
-      "last_pct_change": 0.4296,
+      "last_close": 90.6,
+      "last_pct_change": -3.1016,
       "market": "上市"
     },
     "2891": {
@@ -1584,8 +1598,8 @@
       },
       "last_seen": "2026-11-25",
       "last_classification": null,
-      "last_close": 57.2,
-      "last_pct_change": 0.3509,
+      "last_close": 55.3,
+      "last_pct_change": -3.3217,
       "market": "上市"
     },
     "2618": {
@@ -1598,8 +1612,8 @@
       },
       "last_seen": "2026-11-25",
       "last_classification": null,
-      "last_close": 44.85,
-      "last_pct_change": 5.0351,
+      "last_close": 43.35,
+      "last_pct_change": -3.3445,
       "market": "上市"
     },
     "2881": {
@@ -1612,8 +1626,8 @@
       },
       "last_seen": "2026-11-25",
       "last_classification": null,
-      "last_close": 120.5,
-      "last_pct_change": 1.6878,
+      "last_close": 117.5,
+      "last_pct_change": -2.4896,
       "market": "上市"
     },
     "0056": {
@@ -1626,8 +1640,8 @@
       },
       "last_seen": "2026-11-25",
       "last_classification": null,
-      "last_close": 44.52,
-      "last_pct_change": -1.0667,
+      "last_close": 43.3,
+      "last_pct_change": -2.7403,
       "market": "上市"
     },
     "2892": {
@@ -1640,8 +1654,8 @@
       },
       "last_seen": "2026-11-25",
       "last_classification": null,
-      "last_close": 35.5,
-      "last_pct_change": -0.5602,
+      "last_close": 34.25,
+      "last_pct_change": -3.5211,
       "market": "上市"
     },
     "3665": {
@@ -1656,8 +1670,8 @@
       },
       "last_seen": "2026-11-27",
       "last_classification": null,
-      "last_close": 1315.0,
-      "last_pct_change": 1.5444,
+      "last_close": 1230.0,
+      "last_pct_change": -6.4639,
       "market": "上市"
     },
     "2059": {
@@ -1670,8 +1684,8 @@
       },
       "last_seen": "2026-11-26",
       "last_classification": null,
-      "last_close": 5830.0,
-      "last_pct_change": -0.766,
+      "last_close": 5540.0,
+      "last_pct_change": -4.9743,
       "market": "上市"
     },
     "3167": {
@@ -1684,8 +1698,8 @@
       },
       "last_seen": "2026-11-27",
       "last_classification": null,
-      "last_close": 522.0,
-      "last_pct_change": -6.4516,
+      "last_close": 498.5,
+      "last_pct_change": -4.5019,
       "market": "上市"
     },
     "6285": {
@@ -1698,8 +1712,8 @@
       },
       "last_seen": "2026-11-30",
       "last_classification": null,
-      "last_close": 204.5,
-      "last_pct_change": 3.2828,
+      "last_close": 211.5,
+      "last_pct_change": 3.423,
       "market": "上市"
     },
     "3533": {
@@ -1712,8 +1726,8 @@
       },
       "last_seen": "2026-12-01",
       "last_classification": null,
-      "last_close": 1410.0,
-      "last_pct_change": 0.0,
+      "last_close": 1430.0,
+      "last_pct_change": 1.4184,
       "market": "上市"
     },
     "3491": {
@@ -1728,8 +1742,8 @@
       },
       "last_seen": "2026-12-04",
       "last_classification": null,
-      "last_close": 1430.0,
-      "last_pct_change": 3.6232,
+      "last_close": 1470.0,
+      "last_pct_change": 2.7972,
       "market": "上櫃"
     },
     "8996": {
@@ -1742,8 +1756,8 @@
       },
       "last_seen": "2026-12-04",
       "last_classification": null,
-      "last_close": 1165.0,
-      "last_pct_change": -4.1152,
+      "last_close": 1100.0,
+      "last_pct_change": -5.5794,
       "market": "上市"
     },
     "2355": {
@@ -1758,8 +1772,8 @@
       },
       "last_seen": "2026-12-11",
       "last_classification": "core2",
-      "last_close": 58.4,
-      "last_pct_change": -2.8286,
+      "last_close": 57.4,
+      "last_pct_change": -1.7123,
       "market": "上市"
     },
     "3044": {
@@ -1772,8 +1786,8 @@
       },
       "last_seen": "2026-12-10",
       "last_classification": "core1",
-      "last_close": 485.5,
-      "last_pct_change": 0.7261,
+      "last_close": 474.5,
+      "last_pct_change": -2.2657,
       "market": "上市"
     },
     "2464": {
@@ -1786,24 +1800,24 @@
       },
       "last_seen": "2026-12-11",
       "last_classification": "core1",
-      "last_close": 155.5,
-      "last_pct_change": -6.6066,
+      "last_close": 155.0,
+      "last_pct_change": -0.3215,
       "market": "上市"
     },
     "7765": {
       "name": "中華資安",
       "history": {
         "2026-12-11": 7.1978,
-        "2026-12-16": 7.1964
+        "2026-12-16": 1.4159
       },
       "trade_value_history": {
         "2026-12-11": 5573489175.0,
-        "2026-12-16": 5390182772.0
+        "2026-12-16": 11131284680.0
       },
       "last_seen": "2026-12-16",
       "last_classification": "core1",
-      "last_close": 457.5,
-      "last_pct_change": 9.976,
+      "last_close": 464.0,
+      "last_pct_change": 1.4208,
       "market": "上市"
     }
   },
@@ -1837,7 +1851,7 @@
     "2026-12-10": 711317081214.0,
     "2026-12-11": 689849654621.0,
     "2026-12-14": 750476376680.0,
-    "2026-12-16": 758363096949.0
+    "2026-12-16": 792575379479.0
   },
   "market_breadth": {
     "2026-10-28": 16,
@@ -1869,7 +1883,7 @@
     "2026-12-10": 20,
     "2026-12-11": 30,
     "2026-12-14": 4,
-    "2026-12-16": 22
+    "2026-12-16": 19
   },
   "market_index_pct_change": {
     "2026-10-28": 0.12,
@@ -1901,7 +1915,7 @@
     "2026-12-10": -0.88,
     "2026-12-11": 0.64,
     "2026-12-14": -5.31,
-    "2026-12-16": 0.58
+    "2026-12-16": -2.5
   },
   "red_up_tracker": [
     {
@@ -2339,22 +2353,6 @@
       "frozen_pct": null
     },
     {
-      "code": "2303",
-      "name": "聯電",
-      "market": "上市",
-      "mark_date": "2026-12-14",
-      "status": "pending",
-      "checks_remaining": 1
-    },
-    {
-      "code": "3443",
-      "name": "創意",
-      "market": "上市",
-      "mark_date": "2026-12-14",
-      "status": "pending",
-      "checks_remaining": 1
-    },
-    {
       "code": "3529",
       "name": "力旺",
       "market": "上櫃",
@@ -2371,7 +2369,7 @@
       "market": "上市",
       "mark_date": "2026-12-16",
       "status": "pending",
-      "checks_remaining": 2
+      "checks_remaining": 1
     },
     {
       "code": "3711",
@@ -2379,12 +2377,20 @@
       "market": "上市",
       "mark_date": "2026-12-16",
       "status": "pending",
-      "checks_remaining": 2
+      "checks_remaining": 1
     },
     {
       "code": "00631L",
       "name": "元大台灣50正2",
       "market": "上市",
+      "mark_date": "2026-12-16",
+      "status": "pending",
+      "checks_remaining": 1
+    },
+    {
+      "code": "8299",
+      "name": "群聯",
+      "market": "上櫃",
       "mark_date": "2026-12-16",
       "status": "pending",
       "checks_remaining": 2
